@@ -6,10 +6,12 @@ Aplikasi ini berfungsi untuk:
 2. Melihat daftar barang
 3. Mengubah data barang
 4. Menghapus data barang
+
 Tujuan pembuatan aplikasi ini adalah untuk mempermudah proses pencatatan dan
 pengelolaan inventaris secara lebih terstruktur dan efisien.
 
 Cara Menjalankan Aplikasi
+
 A. Persiapan
 
 Untuk menjalankan aplikasi diperlukan:
@@ -23,6 +25,7 @@ c. Git
 B. Langkah Menjalankan Aplikasi
 
 1. Clone repository dari GitHub:
+
        git clone https://github.com/Rusdianaputra17/ManajemenInventarisApp.git
 2. Buka folder project di Visual Studio Code. 
 3. Jalankan file utama aplikasi (MainApp / Main class). 
