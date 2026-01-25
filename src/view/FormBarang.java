@@ -87,7 +87,7 @@ public class FormBarang extends JFrame {
             if (txtKode.getText().isEmpty() || txtNama.getText().isEmpty() ||
             txtStok.getText().isEmpty() || txtHarga.getText().isEmpty()) {
             JOptionPane.showMessageDialog(this, "Semua field harus diisi sebelum input data!");
-            return; // hentikan proses input
+            return; 
             }
             try {
                 Barang b = new Barang();

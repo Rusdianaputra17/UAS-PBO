@@ -1,4 +1,4 @@
-# Aplikasi Sistem Inventaris Barang)
+# Aplikasi Sistem Inventaris Barang
 
 ## Deskripsi Singkat
 **Aplikasi Sistem Inventaris Barang** adalah aplikasi yang digunakan untuk mencatat dan mengelola data barang secara digital. Di dalam aplikasi ini terdapat fungsi login admin, pengelolaan data barang seperti menambah, melihat, mengubah, dan menghapus data barang, sehingga membantu proses pendataan stok barang secara efisien, aman, dan terstruktur.
@@ -8,7 +8,7 @@ Berikut adalah identitas pengembang aplikasi ini:
 
 
 | Nama Lengkap | NIM | Username GitHub |
-| :--- | :--- | :--- | :--- |
+| :--- | :--- | :--- |
 | **I Wayan Rusdiana Putra** | **240030287** | **Rusdianaputra17** |
 | **Tegar Kurniawan** | **240030379** | **TegarKurniawan838** |
 | **I Kadek Arianta** | **240030104** | **kadek46ari-droid** | 
@@ -62,13 +62,13 @@ Inventaris-App/
 
 ![Login Aplikasi](assets/Login.png)
 
-## 2. Halaman Utama Aplikasi
-
-![Barang Form](assets/Barang.png)
-
-## 3. Login Berhasil
+## 2. Login Berhasil
 
 ![Login Berhasil](assets/LoginBerhasil.png)
+
+## 3. Halaman Utama Aplikasi
+
+![Barang Form](assets/Barang.png)
 
 ## 4. Input Data
 
