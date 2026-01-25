@@ -10,7 +10,7 @@ Aplikasi ini berfungsi untuk:
 Tujuan pembuatan aplikasi ini adalah untuk mempermudah proses pencatatan dan
 pengelolaan inventaris secara lebih terstruktur dan efisien.
 
-Cara Menjalankan Aplikasi
+                          Cara Menjalankan Aplikasi
 
 A. Persiapan
 
