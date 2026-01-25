@@ -123,7 +123,8 @@ Inventaris-App/
   ```
 
  * Jalankan aplikasi melalui file MainApp:
-  ```bash
+    ```bash
     java -cp ".;lib\mysql-connector-j-9.5.0.jar;src" main.MainApp
-  ```
+ ```
+  
 
