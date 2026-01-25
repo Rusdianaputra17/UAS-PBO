@@ -102,29 +102,29 @@ Inventaris-App/
 ```
 
 2. **Setup Database**
-* Buka **Laragon** -> Klik tombol **Database** (membuka phpMyAdmin).
-* Buat database baru dengan nama: **`db_inventaris`**.
-* Pilih database tersebut, lalu klik menu **Import**.
-* Pilih file **`db_inventaris`** yang ada di dalam folder project ini.
-* Klik **Go**
+   * Buka **Laragon** -> Klik tombol **Database** (membuka phpMyAdmin).
+   * Buat database baru dengan nama: **`db_inventaris`**.
+   * Pilih database tersebut, lalu klik menu **Import**.
+   * Pilih file **`db_inventaris`** yang ada di dalam folder project ini.
+   * Klik **Go**
 
 3. **Konfigurasi Koneksi**
-* Buka file `src/config/DatabaseConnection.java`
-* Sesuaikan konfigurasi database dengan server lokal Anda:
-```java
-    private static final String URL = "jdbc:mysql://localhost:3306/db_inventaris";
-    private static final String USER = "root";  // sesuaikan dengan user MySQL
-    private static final String PASSWORD = ""; // sesuaikan dengan password MySQL
-```
+   * Buka file `src/config/DatabaseConnection.java`
+   * Sesuaikan konfigurasi database dengan server lokal Anda:
+      ```java
+      private static final String URL = "jdbc:mysql://localhost:3306/db_inventaris";
+      private static final String USER = "root";  // sesuaikan dengan user MySQL
+      private static final String PASSWORD = ""; // sesuaikan dengan password MySQL
+      ```
 4.  **Jalankan Aplikasi**
- * Compile seluruh file menggunakan perintah berikut: 
-    ```bash
-    javac -cp ".;lib\mysql-connector-j-9.5.0.jar" src\main\MainApp.java src\config\DatabaseConnection.java src\controller\BarangController.java src\controller\AdminController.java src\model\Barang.java src\model\Admin.java src\view\FormBarang.java src\view\FormLogin.java
-    ```
+    * Compile seluruh file menggunakan perintah berikut: 
+      ```bash
+      javac -cp ".;lib\mysql-connector-j-9.5.0.jar" src\main\MainApp.java src\config\DatabaseConnection.java src\controller\BarangController.java src\controller\AdminController.java src\model\Barang.java src\model\Admin.java src\view\FormBarang.java src\view\FormLogin.java
+      ```
 
- * Jalankan aplikasi melalui file MainApp:
-    ```bash
-    java -cp ".;lib\mysql-connector-j-9.5.0.jar;src" main.MainApp
-    ```
+    * Jalankan aplikasi melalui file MainApp:
+      ```bash
+      java -cp ".;lib\mysql-connector-j-9.5.0.jar;src" main.MainApp
+      ```
   
 
