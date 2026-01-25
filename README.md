@@ -11,11 +11,17 @@ pengelolaan inventaris secara lebih terstruktur dan efisien.
 
 Cara Menjalankan Aplikasi
 A. Persiapan
+
 Untuk menjalankan aplikasi diperlukan:
+
 a. Java Development Kit (JDK)
+
 b. Visual Studio Code
+
 c. Git
+
 B. Langkah Menjalankan Aplikasi
+
 1. Clone repository dari GitHub:
        git clone https://github.com/Rusdianaputra17/ManajemenInventarisApp.git
 2. Buka folder project di Visual Studio Code. 
