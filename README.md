@@ -121,9 +121,9 @@ Inventaris-App/
     ```bash
     `javac -cp ".;lib\mysql-connector-j-9.5.0.jar" src\main\MainApp.java src\config\DatabaseConnection.java src\controller\BarangController.java src\controller\AdminController.java src\model\Barang.java src\model\Admin.java src\view\FormBarang.java src\view\FormLogin.java`
   ```
-  
+
 * Jalankan aplikasi melalui file MainApp:
-    ```bash
+  ```bash
     `java -cp ".;lib\mysql-connector-j-9.5.0.jar;src" main.MainApp `
   ```
----
+
